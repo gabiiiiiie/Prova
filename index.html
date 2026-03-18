@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Health Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <h1>Cloud Health Dashboard</h1>
+  <p>Monitoramento de servidores em tempo real</p>
+</header>
+
+<main class="container">
+
+  <section class="grid-cards">
+    <div class="card pastel" id="cpu-card">
+      <h2>CPU</h2>
+      <p id="cpu">0%</p>
+      <div class="barra"><div id="cpu-bar"></div></div>
+    </div>
+
+    <div class="card pastel" id="ram-card">
+      <h2>RAM</h2>
+      <p id="ram">0GB</p>
+      <div class="barra"><div id="ram-bar"></div></div>
+    </div>
+
+    <div class="card pastel" id="temp-card">
+      <h2>Temperatura</h2>
+      <p id="temperatura">0°C</p>
+      <div class="barra"><div id="temp-bar"></div></div>
+    </div>
+  </section>
+
+  <section class="grafico">
+    <canvas id="grafico"></canvas>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Cloud Health Dashboard</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

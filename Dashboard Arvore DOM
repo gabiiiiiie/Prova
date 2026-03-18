@@ -1,0 +1,40 @@
+html (lang="pt-BR")
+│
+├─ head
+│   ├─ meta (charset="UTF-8")
+│   ├─ meta (viewport)
+│   ├─ title (Cloud Health Dashboard)
+│   ├─ link (style.css)
+│   └─ script (chart.js)
+│
+└─ body
+    │
+    ├─ header.header
+    │   ├─ h1 (Cloud Health Dashboard)
+    │   └─ p (Monitoramento de servidores em tempo real)
+    │
+    ├─ main.container
+    │   │
+    │   ├─ section.grid-cards
+    │   │   ├─ div.card.pastel#cpu-card
+    │   │   │   ├─ h2 (CPU)
+    │   │   │   ├─ p#cpu (0%)
+    │   │   │   └─ div.barra → div#cpu-bar
+    │   │   │
+    │   │   ├─ div.card.pastel#ram-card
+    │   │   │   ├─ h2 (RAM)
+    │   │   │   ├─ p#ram (0GB)
+    │   │   │   └─ div.barra → div#ram-bar
+    │   │   │
+    │   │   └─ div.card.pastel#temp-card
+    │   │       ├─ h2 (Temperatura)
+    │   │       ├─ p#temperatura (0°C)
+    │   │       └─ div.barra → div#temp-bar
+    │   │
+    │   └─ section.grafico
+    │       └─ canvas#grafico
+    │
+    ├─ footer.footer
+    │   └─ p (© 2026 Cloud Health Dashboard)
+    │
+    └─ script (script.js) 
